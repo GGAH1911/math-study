@@ -202,3 +202,4 @@ updated: 2026-06-28
 | 2026-12-06 07:46 | widget | accept 0 · skip 0 · 0% | cr 없음 |
 | 2026-12-06 07:47 | widget | accept 0 · skip 0 · 0% | cr 없음 |
 | 2026-12-07 13:34 | widget | accept 0 · skip 0 · 0% | cr 없음 |
+| 2026-12-08 03:00 | widget | accept 0 · skip 0 · 0% | cr 없음 |
